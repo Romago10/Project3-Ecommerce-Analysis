@@ -1,0 +1,6 @@
+# Direct dependencies used by the notebook; this is not a version lock.
+pandas
+numpy
+matplotlib
+seaborn
+notebook
